@@ -1,0 +1,6 @@
+{
+  "name": "ZHU Vision - Brand CIS Portfolio",
+  "description": "ZHU Vision (主視覺物誌) - A high-fidelity brand Corporate Identity System (CIS) and creative cultural portfolio presenting key visuals, mascots, posters, and curated merchandise.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
